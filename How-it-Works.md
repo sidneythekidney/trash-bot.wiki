@@ -44,3 +44,8 @@ To increase the effects of alpha-beta pruning, move ordering was also implemente
 ### Results of Pruning and Move Ordering
 Two positions were chosen to evaluate the effects of pruning and move ordering as shown below. One is the opening position, and another an obvious capture position, both with white to move
 ![image](https://user-images.githubusercontent.com/53071155/167241642-68a8b092-6786-46f1-9456-c1ac3da177b5.png)
+
+From these positions, the total number of positions evaluated was calculated and then the number of positions evaluated using both pruning and pruning with move ordering from a depth of 6, with results shown below
+![image](https://user-images.githubusercontent.com/53071155/167241790-29b3962c-51af-4bcd-8a84-90119a06ea62.png)
+
+Clearly, pruning plays a significant role in reducing the number of nodes needing to be evaluated, and coupled with move ordering this number can be further reduced, especially in obvious capture positions.

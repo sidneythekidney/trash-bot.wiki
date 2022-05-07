@@ -13,7 +13,7 @@ To store piece position efficiently and provide quick move calculation, pieces w
 
 Note that a 1 represents the occupation of a square by that piece while a 0 represents that square not being occupied
 
-To calculate the possible moves for each piece in the bitboard, tables were constructed containing possible moves for each piece on a given square. For pawns, knights, kings, and queens, this is relatively straight forward. For sliding pieces, this is much more difficult, since their movement can be blocked by other pieces
+To calculate the possible moves for each piece in the bitboard, tables were constructed containing possible moves for each piece on a given square. For pawns, knights, kings, and queens, this is relatively straight forward. For sliding pieces, this is much more difficult, since their movement to one square can be blocked by another piece on a completely different square
 
 ### Efficient Sliding Piece Move Generation
 To calculate moves for sliding pieces (rooks and bishops), magic bitboards were used, as opposed to an iterative approach. This process involves the following which is performed upon program initialization

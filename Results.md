@@ -4,4 +4,4 @@ To evaluate the engine in an actual game, the engine played Nelson, a popular ch
 
 ![board](https://user-images.githubusercontent.com/53071155/167242122-8cfbecd3-69a7-4a19-912a-14c1c6f0c8fb.gif)
 
-Trashbot wins! It brilliantly sacrifices both knights to capture Nelson's precious queen, tortures him a little, then finishes with a beautiful backwards queen checkmate. What a game!
+Trashbot wins with 94% accuracy! It brilliantly sacrifices both knights to capture Nelson's precious queen, tortures him a little, then finishes with a beautiful backwards queen checkmate. What a game!

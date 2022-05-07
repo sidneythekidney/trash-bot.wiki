@@ -24,3 +24,6 @@ To calculate moves for sliding pieces (rooks and bishops), magic bitboards were 
 ![image](https://user-images.githubusercontent.com/53071155/167240154-a627377c-a86c-4e0f-af52-47d24ec2a446.png)
 
 Again, the above process is done upon program initialization. When we want to generate the available moves for sliding pieces in-game, we simply obtain the blocker mask, multiply by the corresponding magic number for whatever the piece is on to obtain the unique hash key, then obtain available moves given this blocker from the table using the unique hash key. This ensures efficient sliding piece move generation in O(1) time following simple bitwise operations combined with a multiplication step.
+
+## Efficient Best Move Calculation Using Alpha-Beta Pruning
+After ensuring move generation is working correctly by testing using a [Perft function](https://www.chessprogramming.org/Perft#Pseudo_Legal_Moves), we can move on to move evaluation and calculating the best move, the last step in constructing the chess engine. Chess is a two-player, zero-sum game, which means we can find the best move using the alpha-beta algorithm.

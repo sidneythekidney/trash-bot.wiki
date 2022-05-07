@@ -2,7 +2,7 @@
 
 This page provides a guide to installing and running the chess engine locally
 
-To install and run the engine locally follow the below simple instructions
+To install and run the engine locally follow the simple instructions below
 1. From the command line run ```$ git clone https://github.com/sidneythekidney/trash-bot.git```
 2. Run ```$ cd trash-bot```
 3. For a UCI chess executable for Linux, run ```$ make trash_bot_linux```

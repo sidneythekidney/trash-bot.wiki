@@ -30,6 +30,6 @@ After ensuring move generation is working correctly by testing using a [Perft fu
 
 Importantly, the search space can be critically reduced by applying pruning, which saves a lot of time for the chess engine to explore at greater depths, and decreases the time taken to find the best move up to a particular depth. An example of pruning occurs if White finds a branch that results in a better position for black. Since black can force a better position for itself by taking this branch, white will not take it, resulting in additional moves stemming off this branch not needing to be explored. This can be similarly applied from black's perspective. The below image highlights the effects of alpha-beta pruning at a depth of 2
 
-![image](https://user-images.githubusercontent.com/53071155/167240857-b7fb2661-8160-424e-9455-c71c120a495a.png)
+![image](https://user-images.githubusercontent.com/53071155/167240882-0fbc7172-87f1-4220-8d40-060e71c6da21.png)
 
 

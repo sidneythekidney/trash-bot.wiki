@@ -41,3 +41,6 @@ To increase the effects of alpha-beta pruning, move ordering was also implemente
 
 ![image](https://user-images.githubusercontent.com/53071155/167241151-21152731-b3f1-405f-a943-001e261fd4ad.png)
 
+### Results of Pruning and Move Ordering
+Two positions were chosen to evaluate the effects of pruning and move ordering as shown below. One is the opening position, and another an obvious capture position, both with white to move
+![image](https://user-images.githubusercontent.com/53071155/167241642-68a8b092-6786-46f1-9456-c1ac3da177b5.png)

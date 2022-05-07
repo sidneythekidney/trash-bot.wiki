@@ -1,0 +1,1 @@
+This page provides a guide to installing and running the chess engine locally
